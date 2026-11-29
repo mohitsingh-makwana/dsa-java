@@ -31,7 +31,7 @@ public class SquaresOfASortedArray {
 
     public static void main(String[] args) {
         int[] nums=new int[]{2,2,3,3,7,11,11,15};
-        int n=nums.length;
+       
 
         int ans[]=squaresOfASortedArray(nums);
         
