@@ -10,7 +10,7 @@
 
 
 
-class ReverseVowelOfAString {
+class ReverseVowelsOfAString {
     public static String reverseVowels(String s) {
         char c[]=s.toCharArray();
         int l=0;
