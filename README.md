@@ -26,6 +26,8 @@ My Data Structures and Algorithms practice in Java. I solve problems from LeetCo
 | 5 | Move Zeroes | Arrays/Two Pointers | Easy | [Java](DSA-JAVA/Arrays/1.TwoPointers/MoveZeroes.java) |
 | 6 | Merge Sorted Array | Arrays/Two Pointers | Easy | [Java](DSA-JAVA/Arrays/1.TwoPointers/MergeSortedArray.java) |
 | 7 | Valid Palindrome | Arrays/Two Pointers | Easy | [Java](DSA-JAVA/Arrays/1.TwoPointers/ValidPalindrome.java) |
+| 8 | Reverse Vowels of a String | Arrays/Two Pointers | Easy | [Java](DSA-JAVA/Arrays/1.TwoPointers/ReverseVowelsOfAString.java) |
+
 
 
 
