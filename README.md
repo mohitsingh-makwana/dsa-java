@@ -28,6 +28,7 @@ My Data Structures and Algorithms practice in Java. I solve problems from LeetCo
 | 7 | Valid Palindrome | Arrays/Two Pointers | Easy | [Java](DSA-JAVA/Arrays/1.TwoPointers/ValidPalindrome.java) |
 | 8 | Reverse Vowels of a String | Arrays/Two Pointers | Easy | [Java](DSA-JAVA/Arrays/1.TwoPointers/ReverseVowelsOfAString.java) |
 | 9 | Reverse String | Arrays/Two Pointers | Easy | [Java](DSA-JAVA/Arrays/1.TwoPointers/ReverseString.java) |
+| 10 | Intersection of Two Arrays | Arrays/Two Pointers | Easy | [Java](DSA-JAVA/Arrays/1.TwoPointers/IntersectionOfTwoArrays.java) |
 
 
 
