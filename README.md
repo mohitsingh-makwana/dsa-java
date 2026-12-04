@@ -29,7 +29,7 @@ My Data Structures and Algorithms practice in Java. I solve problems from LeetCo
 | 8 | Reverse Vowels of a String | Arrays/Two Pointers | Easy | [Java](DSA-JAVA/Arrays/1.TwoPointers/ReverseVowelsOfAString.java) |
 | 9 | Reverse String | Arrays/Two Pointers | Easy | [Java](DSA-JAVA/Arrays/1.TwoPointers/ReverseString.java) |
 | 10 | Intersection of Two Arrays | Arrays/Two Pointers | Easy | [Java](DSA-JAVA/Arrays/1.TwoPointers/IntersectionOfTwoArrays.java) |
-
+| 11 | Sort Array by Parity | Arrays/Two Pointers | Easy | [Java](DSA-JAVA/Arrays/1.TwoPointers/SortArrayByParity.java) |
 
 
 
